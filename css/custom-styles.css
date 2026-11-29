@@ -78,11 +78,11 @@ body {
 }
 
 .nav-pill {
-  background: rgba(18, 21, 30, 0.75);
+  background: rgba(18, 21, 30, 0.85);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-full);
+  border-radius: 14px;
   padding: 0.6rem 1.4rem;
   display: flex;
   align-items: center;
@@ -132,7 +132,7 @@ body {
   background: var(--primary);
   color: #fff !important;
   padding: 0.45rem 1.1rem;
-  border-radius: var(--radius-full);
+  border-radius: 6px;
   font-size: 0.85rem;
   font-weight: 600;
   text-decoration: none;
@@ -197,9 +197,9 @@ body {
 }
 
 .hero-title .gradient-text {
-  background: linear-gradient(135deg, #fff 30%, var(--primary) 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: #fff;
+  background: none;
+  -webkit-text-fill-color: initial;
 }
 
 .hero-description {
@@ -222,7 +222,7 @@ body {
   background: var(--primary);
   color: #fff;
   padding: 0.85rem 2rem;
-  border-radius: var(--radius-full);
+  border-radius: 8px;
   font-weight: 600;
   font-size: 0.95rem;
   text-decoration: none;
@@ -237,14 +237,14 @@ body {
   background: var(--primary-hover);
   color: #fff;
   transform: translateY(-2px);
-  box-shadow: 0 10px 25px var(--primary-glow);
+  box-shadow: 0 8px 20px var(--primary-glow);
 }
 
 .btn-minimal-outline {
   background: rgba(255, 255, 255, 0.04);
   color: #fff;
   padding: 0.85rem 1.85rem;
-  border-radius: var(--radius-full);
+  border-radius: 8px;
   font-weight: 600;
   font-size: 0.95rem;
   text-decoration: none;
@@ -257,16 +257,16 @@ body {
 
 .btn-minimal-outline:hover {
   background: rgba(255, 255, 255, 0.08);
-  border-color: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.25);
   color: #fff;
   transform: translateY(-2px);
 }
 
 .btn-minimal-gold {
-  background: linear-gradient(135deg, #eab308, #ca8a04);
-  color: #0f1218 !important;
+  background: #facc15;
+  color: #000 !important;
   padding: 0.85rem 1.85rem;
-  border-radius: var(--radius-full);
+  border-radius: 8px;
   font-weight: 700;
   font-size: 0.95rem;
   text-decoration: none;
@@ -275,14 +275,13 @@ body {
   gap: 0.55rem;
   transition: var(--transition);
   border: 1px solid #facc15;
-  box-shadow: 0 4px 18px rgba(234, 179, 8, 0.25);
 }
 
 .btn-minimal-gold:hover {
-  background: linear-gradient(135deg, #facc15, #eab308);
+  background: #fde047;
   color: #000 !important;
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(234, 179, 8, 0.45);
+  box-shadow: 0 8px 24px rgba(234, 179, 8, 0.35);
 }
 
 /* Quick Metrics Row */
@@ -676,7 +675,7 @@ body {
   background: rgba(255, 255, 255, 0.04);
   color: var(--text-muted);
   border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-full);
+  border-radius: 6px;
   padding: 0.45rem 1.25rem;
   font-size: 0.85rem;
   font-weight: 600;
@@ -1314,14 +1313,22 @@ body {
   }
 }
 
-/* Animations */
+/* Animations & Subtle Reveals */
 .reveal-on-scroll {
   opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  transform: translateY(12px);
+  transition: opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1), transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .reveal-on-scroll.is-visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-on-scroll {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
 }
