@@ -193,12 +193,44 @@ body {
 }
 
 .hero-title {
-  font-size: clamp(2.4rem, 5.5vw, 4.2rem);
+  font-size: clamp(2.2rem, 5.5vw, 4.2rem);
   font-weight: 800;
-  line-height: 1.15;
+  line-height: 1.2;
   letter-spacing: -0.035em;
   color: var(--text-main);
-  margin-bottom: 1.5rem;
+  margin-bottom: 1.75rem;
+}
+
+.hero-title .title-line {
+  display: block;
+}
+
+.hero-title .title-prep {
+  font-weight: 500;
+  color: var(--text-dim);
+  font-size: 0.88em;
+  letter-spacing: -0.01em;
+  margin-right: 0.15em;
+}
+
+.hero-title .title-focus-idea {
+  font-weight: 800;
+  color: var(--text-main);
+  letter-spacing: -0.03em;
+}
+
+.hero-title .title-focus-frame {
+  font-weight: 800;
+  color: var(--primary);
+  background: linear-gradient(135deg, var(--primary) 0%, #c2410c 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -0.03em;
+}
+
+.hero-title .title-accent-dot {
+  color: var(--primary);
+  -webkit-text-fill-color: var(--primary);
 }
 
 .hero-title .gradient-text {
@@ -208,11 +240,24 @@ body {
 }
 
 .hero-description {
-  font-size: 1.15rem;
+  font-size: 1.08rem;
   color: var(--text-muted);
-  max-width: 680px;
-  margin-bottom: 2.5rem;
-  line-height: 1.7;
+  max-width: 780px;
+  margin-bottom: 2.25rem;
+  line-height: 1.75;
+}
+
+.hero-description p {
+  margin-bottom: 1rem;
+}
+
+.hero-description p:last-child {
+  margin-bottom: 0;
+}
+
+.hero-description strong {
+  color: var(--text-main);
+  font-weight: 600;
 }
 
 .hero-actions {
