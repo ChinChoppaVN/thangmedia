@@ -214,9 +214,14 @@ body {
 }
 
 .hero-title .title-focus-idea {
-  font-weight: 800;
+  font-family: 'Dancing Script', cursive;
+  font-weight: 700;
+  font-size: 1.24em;
+  line-height: 1;
   color: var(--text-main);
-  letter-spacing: -0.03em;
+  letter-spacing: 0.01em;
+  display: inline-block;
+  padding-right: 0.08em;
 }
 
 .hero-title .title-focus-frame {
@@ -339,11 +344,11 @@ body {
 /* Quick Metrics Row */
 .hero-metrics {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 1.5rem;
   padding-top: 2rem;
   border-top: 1px solid var(--border-subtle);
-  max-width: 720px;
+  max-width: 460px;
 }
 
 .metric-item h4 {
@@ -1346,7 +1351,7 @@ body {
     min-height: 400px;
   }
   .hero-metrics {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
     gap: 1rem;
   }
   .floating-zalo span {
